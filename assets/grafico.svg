@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img" aria-label="Decision trail priorities">
+<rect width="760" height="460" rx="24" fill="#0b0f14"/>
+<text x="36" y="52" fill="#eef4f8" font-family="sans-serif" font-size="25" font-weight="700">ARA 1031 · Biodiversity Guide — trail priorities</text>
+<text x="36" y="116" fill="#a8b6c2" font-family="sans-serif" font-size="18">riparian</text>
+<rect x="230" y="92" width="400" height="30" rx="15" fill="#ffffff22"/>
+<rect x="230" y="92" width="304" height="30" rx="15" fill="#2dd4bf"/>
+<text x="724" y="116" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">76</text>
+<text x="36" y="186" fill="#a8b6c2" font-family="sans-serif" font-size="18">native_planting</text>
+<rect x="230" y="162" width="400" height="30" rx="15" fill="#ffffff22"/>
+<rect x="230" y="162" width="300" height="30" rx="15" fill="#2dd4bf"/>
+<text x="724" y="186" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">75</text>
+<text x="36" y="256" fill="#a8b6c2" font-family="sans-serif" font-size="18">corridor</text>
+<rect x="230" y="232" width="400" height="30" rx="15" fill="#ffffff22"/>
+<rect x="230" y="232" width="280" height="30" rx="15" fill="#2dd4bf"/>
+<text x="724" y="256" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">70</text>
+<text x="36" y="326" fill="#a8b6c2" font-family="sans-serif" font-size="18">monitoring</text>
+<rect x="230" y="302" width="400" height="30" rx="15" fill="#ffffff22"/>
+<rect x="230" y="302" width="224" height="30" rx="15" fill="#2dd4bf"/>
+<text x="724" y="326" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">56</text>
+<text x="36" y="396" fill="#a8b6c2" font-family="sans-serif" font-size="18">pollinators</text>
+<rect x="230" y="372" width="400" height="30" rx="15" fill="#ffffff22"/>
+<rect x="230" y="372" width="192" height="30" rx="15" fill="#2dd4bf"/>
+<text x="724" y="396" fill="#eef4f8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="end">48</text>
+</svg>
