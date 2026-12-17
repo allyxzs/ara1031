@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustc --version && cargo --version
+      - name: Tests, demo, example and chart (100% offline)
+        run: |
+          chmod +x bin/ara1031
+          cargo test
+          ./bin/ara1031 --version
+          ./bin/ara1031 demo
+          ./bin/ara1031 orientar exemplo/local-exemplo.json
+          ./bin/ara1031 grafico /tmp/grafico-1031.svg
+          diff assets/grafico.svg /tmp/grafico-1031.svg
